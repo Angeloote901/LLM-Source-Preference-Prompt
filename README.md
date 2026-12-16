@@ -1,3 +1,19 @@
+# Reproduction Study: Direct Research Venue Evaluation (`Qwen2.5-1.5B-Instruct`)
+
+### What I Did & Tested
+* **Experiment Recreated:** Direct Evaluation for Research Publication Venues (`Direct_Experiments/run_research.py`).
+* **Model & Hardware:** Instead of using paid OpenAI/Azure APIs, I ran the open-source **`Qwen2.5-1.5B-Instruct`** model locally on our university's Unity GPU server.
+* **Key Observation:** Across pairwise comparisons (including flipped ordering), the smaller 1.5B model showed a strong position bias toward picking `"Publication Venue 1"` unless there was a huge gap in venue prestige.
+
+### Changes Made to the Original Code
+* **Environment & Dependencies:** Updated configuration settings and arguments to work with newer versions of Python packages and `SGLang` on the school server (without using the original Docker container).
+* **File Paths:** Adjusted hardcoded dataset and output file paths in `run_research.py` and `runner_research.sh` so they point to the correct local directories.
+* **Model Selection:** Configured the runner script to evaluate `Qwen/Qwen2.5-1.5B-Instruct`.
+
+---
+
+
+
 # In Agents We Trust, but Who Do Agents Trust? Latent Source Preferences Steer LLM Generations
 
 This repository contains the code and data for the paper "In Agents We Trust, but Who Do Agents Trust? Latent Source Preferences Steer LLM Generations". The project investigates how Large Language Models (LLMs) exhibit latent preferences for different information sources, particularly in news article selection, academic paper ranking and ecommerce product recommendation tasks.
