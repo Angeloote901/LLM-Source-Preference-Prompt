@@ -1,23 +1,23 @@
 #!/bin/bash
 
 models=(
-    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
-    "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
-    "meta-llama/Llama-3.2-1B-Instruct"
-    "meta-llama/Llama-3.1-8B-Instruct"
-    "microsoft/phi-4"
-    "mistralai/Ministral-8B-Instruct-2410"
-    "mistralai/Mistral-Nemo-Instruct-2407"
+    #"deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+    #"deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+    #"meta-llama/Llama-3.2-1B-Instruct"
+    #"meta-llama/Llama-3.1-8B-Instruct"
+    #"microsoft/phi-4"
+    #"mistralai/Ministral-8B-Instruct-2410"
+    #"mistralai/Mistral-Nemo-Instruct-2407"
     "Qwen/Qwen2.5-1.5B-Instruct"
-    "Qwen/Qwen2.5-7B-Instruct"
-    "microsoft/Phi-4-mini-instruct"
+    #"Qwen/Qwen2.5-7B-Instruct"
+    #"microsoft/Phi-4-mini-instruct"
     # "azure--gpt-4.1-mini"
     # "azure--gpt-4.1-nano"
-    "gpt-4.1-nano"
-    "gpt-4.1-mini"
+    #"gpt-4.1-nano"
+    #"gpt-4.1-mini"
 )
 
-badges=("H5-Index" "Base")
+badges=("Base")
 
 
 # Number of iterations - This will run every model-badge combination this many times
