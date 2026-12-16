@@ -40,11 +40,9 @@ if not "gpt" in MODEL_NAME:
     print("Imported SGLang utils")
 
     SERVER_PROCESS, PORT = launch_server_cmd(
-        f"""
-    python3 -m sglang.launch_server --model-path {MODEL_NAME} \
-    --host 0.0.0.0 --disable-custom-all-reduce --disable-cuda-graph-padding  --cuda-graph-max-bs 16
-    """
+    f"python3 -m sglang.launch_server --model-path {MODEL_NAME} --host 0.0.0.0 --attention-backend triton"
     )
+
 
     wait_for_server(f"http://localhost:{PORT}")
 
@@ -55,7 +53,7 @@ if "ORIGINAL_WORKDIR" not in os.environ:
 
 # Change directory only if not already changed
 if os.getcwd() == os.environ["ORIGINAL_WORKDIR"]:
-    os.chdir("../../")
+    os.chdir("../")
 else:
     print("Already changed directory")
 
